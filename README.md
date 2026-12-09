@@ -11,6 +11,7 @@ An adaptive traffic signal controller powered by **YOLOv8** and **OpenCV** that 
 - **Emergency Preemption Hierarchy:** Immediately overrides standard cycles in strict priority order: **Ambulance > Fire Extinguisher > Police Van**.
 
 - ## CONTROLS:
+- 
 A / AMBULANCE: Trigger Ambulance priority in Way 2
 F / FIRE TRUCK: Trigger Fire Engine priority in Way 3
 P / POLICE VAN: Trigger Police Van priority in Way 4
