@@ -18,7 +18,7 @@ An adaptive traffic signal controller powered by **YOLOv8** and **OpenCV** that 
 - **Q / QUIT:** Close application
 
 ## Trouble Shooters
-if keys on keyboards are not working while  the  script is running use the keys on the screen to give trigger emergency vehicles in ways. And click Q button to  close the application to do the normal weightage cycle. 
+if keys on keyboards are not working while  the  script is running use the keys on the screen to give trigger emergency vehicles in ways. And click C button to  close the application to do the normal weightage cycle. 
 
 
 ## Installation & Usage
