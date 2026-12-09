@@ -10,13 +10,12 @@ An adaptive traffic signal controller powered by **YOLOv8** and **OpenCV** that 
 - **Dynamic Green Time Allocation:** Scales active green time between **30 seconds** (min) and **60 seconds** (max) while keeping the remaining three approaches red.
 - **Emergency Preemption Hierarchy:** Immediately overrides standard cycles in strict priority order: **Ambulance > Fire Extinguisher > Police Van**.
 
-- ## CONTROLS:
-  
--A / AMBULANCE: Trigger Ambulance priority in Way 2
--F / FIRE TRUCK: Trigger Fire Engine priority in Way 3
--P / POLICE VAN: Trigger Police Van priority in Way 4
--C / CLEAR ALL: Clear emergency preemption and resume weightage cycle
--Q / QUIT: Close application
+- ## CONTROLS: 
+- **A / AMBULANCE:** Trigger Ambulance priority in Way 2
+- **F / FIRE TRUCK:** Trigger Fire Engine priority in Way 3
+- **P / POLICE VAN:** Trigger Police Van priority in Way 4
+- **C / CLEAR ALL:** Clear emergency preemption and resume weightage cycle
+- **Q / QUIT:** Close application
 
 ## Trouble Shooters
 if keys on keyboards are not working while  the  script is running use the keys on the screen to give trigger emergency vehicles in ways. And click Q button to  close the application to do the normal weightage cycle. 
